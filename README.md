@@ -1,38 +1,55 @@
+<img src="assets/nautilus_lockup.png" width="420" alt="Nautilus">
+
 # Nautilus releases
 
-Nautilus gives AI systems something they normally don't have: real memory. Your documents, books, and notes get organized into layered memory that persists across sessions, every answer carries provenance back to its source, and claims get checked against stored evidence instead of guessed.
+Releases and documentation for Nautilus, a memory system for AI. Published by [National Standard Consulting](https://nationalstandardconsulting.com).
 
-This repository holds release artifacts only: installers and checksums. Source code is not published here.
+This repository holds release artifacts only. Installers and checksums are on the [Releases page](https://github.com/National-Standard-Consulting/nautilus-releases/releases). Source code is not published here.
+
+## What Nautilus does
+
+- Ingests your documents, notes, and reference material into a local memory vault
+- Carries knowledge across sessions instead of starting from zero each time
+- Records the source of every stored fact, so an answer can be traced to where it came from
+- Checks claims against stored evidence before presenting them
+
+Everything runs on your machine. See [Privacy](docs/PRIVACY.md) for the full statement.
 
 ## Current release
 
-**[Nautilus v0.3.0-beta.1 (Windows)](https://github.com/National-Standard-Consulting/nautilus-releases/releases/tag/v0.3.0-beta.1)**
-Private beta, free during the program. Installer is about 1.4 GB.
+| | |
+|---|---|
+| Version | [v0.3.0-beta.1](https://github.com/National-Standard-Consulting/nautilus-releases/releases/tag/v0.3.0-beta.1) |
+| Platform | Windows 10 / 11, 64-bit |
+| Installer | ~1.4 GB, per-user install, no admin rights required |
+| Status | Private beta, free during the program |
 
-- [Install guide](docs/INSTALL.md): requirements, download, verify, first run
-- [Known issues](docs/KNOWN_ISSUES.md): what's rough in this build, with workarounds
-- [Privacy](docs/PRIVACY.md): what leaves your machine during the beta
+**Start here:** [Install guide](docs/INSTALL.md)  
+**Before reporting a problem:** [Known issues](docs/KNOWN_ISSUES.md)  
+**How data is handled:** [Privacy](docs/PRIVACY.md)
 
-Before installing, confirm your download matches what we published:
+Verify any download before running it:
 
 ```
 certutil -hashfile Nautilus_v0.3.0-beta.1_setup.exe SHA256
 ```
 
-Compare the result against `SHA256SUMS` in the same release.
+The output must match `SHA256SUMS` in the same release. If it does not, do not run the file and contact us through the report form.
 
-## Something broke? Tell us
+## Reporting an issue
 
-Broken is useful. A beta exists to find what breaks, and we read every report: **[Report an issue](https://nautilus-beta-feedback.chrisyoung8456.workers.dev)**.
+Use the [report form](https://nautilus-beta-feedback.chrisyoung8456.workers.dev). Include:
 
-- Tell us what happened, what you expected, and where in the app you were.
-- An email is optional: include one if you want us to come back to you.
-- If we ask for logs, they live at `%LOCALAPPDATA%\Nautilus\local_workspace\vault\memory\`.
-- Nothing is collected automatically. Reporting is always your call.
+1. What happened
+2. What you expected to happen
+3. Where you were in the app
 
-## Release rhythm
+An email address is optional; include one if you want a reply. If we need logs, they are at `%LOCALAPPDATA%\Nautilus\local_workspace\vault\memory\`, and you choose what to send. No diagnostic data leaves your machine on its own.
 
-New beta builds land on a weekly Tuesday cadence. Each release page carries its own notes and checksums; [Known issues](docs/KNOWN_ISSUES.md) always describes the newest build. If a Tuesday produces no build, that's a decision or a snag, not silence by design.
+## How the beta runs
+
+- New builds are published on Tuesdays, or we state why there is no build
+- Every release page carries its own notes and checksums
+- [Known issues](docs/KNOWN_ISSUES.md) always describes the most recent build
 
 National Standard Consulting
-https://nationalstandardconsulting.com
