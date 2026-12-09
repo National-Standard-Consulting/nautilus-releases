@@ -18,7 +18,7 @@ evidence check behind them, every session, on your own machine.
 
 **[Install](#quick-start)** · **[Current release](#current-release)** · **[Requirements](#requirements)** · **[Privacy](docs/PRIVACY.md)** · **[Known issues](docs/KNOWN_ISSUES.md)** · **[Report a problem](#reporting-an-issue)**
 
-*Published by [National Standard Consulting](https://nationalstandardconsulting.com). Private beta, free during the program.*
+*Published by [National Standard Consulting](https://nationalstandardconsulting.com). Public beta, free during the program.*
 
 </div>
 
@@ -59,7 +59,7 @@ Full walkthrough, including where your data lives and how to update: [Install gu
 | Version | [v0.3.0-beta.2](https://github.com/National-Standard-Consulting/nautilus-releases/releases/tag/v0.3.0-beta.2) |
 | Platform | Windows 10 / 11, 64-bit |
 | Installer | ~1 GB, per-user install, no admin rights required |
-| Status | Private beta, free during the program |
+| Status | Public beta, free during the program |
 
 **Before reporting a problem:** [Known issues](docs/KNOWN_ISSUES.md) always describes the most recent build.
 
