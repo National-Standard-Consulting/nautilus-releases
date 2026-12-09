@@ -14,14 +14,14 @@ The disk and memory figures are working numbers for the beta, not measured minim
 
 ## Install
 
-1. Download `Nautilus_v0.3.0-beta.1_setup.exe` from the [release page](https://github.com/National-Standard-Consulting/nautilus-releases/releases/tag/v0.3.0-beta.1).
+1. Download `Nautilus_v0.3.0-beta.2_setup.exe` from the [release page](https://github.com/National-Standard-Consulting/nautilus-releases/releases/tag/v0.3.0-beta.2).
 2. Verify the checksum:
    ```
-   certutil -hashfile Nautilus_v0.3.0-beta.1_setup.exe SHA256
+   certutil -hashfile Nautilus_v0.3.0-beta.2_setup.exe SHA256
    ```
    The output must match `SHA256SUMS` in the same release. If it does not, delete the file and report it.
 3. Run the installer. Beta builds are not code-signed, so Windows SmartScreen will warn. Select **More info**, then **Run anyway**. Signed builds are planned before general release.
-4. On first launch, a consent dialog offers optional starter content. Accept or decline; declining leaves a working program with an empty vault, which you can fill with your own documents.
+4. When setup shows the consent prompt, it lists the required runtime components and their sizes (~46 MB total, each SHA-256 verified; model weights are already inside the installer). Select **Yes** to proceed; selecting No or Cancel aborts the install. Unattended installs can pre-grant this with `/CONSENT=yes`.
 
 ## Your data
 

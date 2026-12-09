@@ -43,12 +43,12 @@ That is what makes packaged knowledge something you can stake work on, instead o
 **2. Verify** the download before running it:
 
 ```
-certutil -hashfile Nautilus_v0.3.0-beta.1_setup.exe SHA256
+certutil -hashfile Nautilus_v0.3.0-beta.2_setup.exe SHA256
 ```
 
 The output must match `SHA256SUMS` in the same release. If it does not, do not run the file and [report it](#reporting-an-issue).
 
-**3. Install and launch.** Beta builds are not code-signed, so Windows SmartScreen will warn: select **More info**, then **Run anyway**. On first launch, a consent dialog offers optional starter content; declining leaves a working program with an empty vault you can fill with your own documents.
+**3. Install and launch.** Beta builds are not code-signed, so Windows SmartScreen will warn: select **More info**, then **Run anyway**. During setup, a consent prompt lists the required runtime downloads (~46 MB total, each SHA-256 verified; model weights ship inside the installer); declining aborts setup. For unattended installs, pass `/CONSENT=yes` to pre-grant that prompt.
 
 Full walkthrough, including where your data lives and how to update: [Install guide](docs/INSTALL.md).
 
@@ -56,9 +56,9 @@ Full walkthrough, including where your data lives and how to update: [Install gu
 
 | | |
 |---|---|
-| Version | [v0.3.0-beta.1](https://github.com/National-Standard-Consulting/nautilus-releases/releases/tag/v0.3.0-beta.1) |
+| Version | [v0.3.0-beta.2](https://github.com/National-Standard-Consulting/nautilus-releases/releases/tag/v0.3.0-beta.2) |
 | Platform | Windows 10 / 11, 64-bit |
-| Installer | ~1.4 GB, per-user install, no admin rights required |
+| Installer | ~1 GB, per-user install, no admin rights required |
 | Status | Private beta, free during the program |
 
 **Before reporting a problem:** [Known issues](docs/KNOWN_ISSUES.md) always describes the most recent build.

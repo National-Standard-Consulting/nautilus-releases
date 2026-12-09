@@ -1,6 +1,6 @@
 # Privacy statement for the beta
 
-**No data leaves your machine on its own.** In v0.3.0-beta.1 all AI models run locally. The program makes no cloud connections for inference, telemetry, crash reporting, or license checks.
+**No data leaves your machine on its own.** In v0.3.0-beta.2 all AI models run locally. The program makes no cloud connections for inference, telemetry, crash reporting, or license checks.
 
 Details:
 
